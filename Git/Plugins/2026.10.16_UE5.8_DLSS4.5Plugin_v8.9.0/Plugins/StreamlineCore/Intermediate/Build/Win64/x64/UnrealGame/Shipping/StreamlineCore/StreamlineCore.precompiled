@@ -1,0 +1,12 @@
+{
+	"OutputFiles": [
+		"StreamlineCore.cpp.obj",
+		"StreamlineDeepDVC.cpp.obj",
+		"StreamlineDLSSG.cpp.obj",
+		"StreamlineDLSSGCustomPresent.cpp.obj",
+		"StreamlineReflex.cpp.obj",
+		"StreamlineViewExtension.cpp.obj",
+		"StreamlineViewTracking.cpp.obj"
+	],
+	"ToolChainVersion": "14.44.35219"
+}

@@ -1,0 +1,8 @@
+{
+	"OutputFiles": [
+		"StreamlineShaders.cpp.obj",
+		"UIHintExtractionPass.cpp.obj",
+		"VelocityCombinePass.cpp.obj"
+	],
+	"ToolChainVersion": "14.44.35219"
+}

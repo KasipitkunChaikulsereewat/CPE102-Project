@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"StreamlineDXGIRHI.cpp.obj",
+		"StreamlineDXGISwapchainProxy.cpp.obj"
+	],
+	"ToolChainVersion": "14.44.35219"
+}

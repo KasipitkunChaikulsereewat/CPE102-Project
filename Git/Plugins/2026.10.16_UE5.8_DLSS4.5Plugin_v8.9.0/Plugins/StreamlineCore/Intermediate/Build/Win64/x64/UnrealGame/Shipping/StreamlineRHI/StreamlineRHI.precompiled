@@ -1,0 +1,9 @@
+{
+	"OutputFiles": [
+		"Module.StreamlineRHI.cpp.obj",
+		"StreamlineAPI.cpp.obj",
+		"StreamlineRHI.cpp.obj",
+		"StreamlineSecureLoad.cpp.obj"
+	],
+	"ToolChainVersion": "14.44.35219"
+}

@@ -1,0 +1,9 @@
+{
+	"OutputFiles": [
+		"Module.DLSSMPS.cpp.obj",
+		"DLSSMoviePipelineSupportModule.cpp.obj",
+		"MoviePipelineDLSSSetting.cpp.obj",
+		"MovieGraphDLSSRenderPassNode.cpp.obj"
+	],
+	"ToolChainVersion": "14.44.35219"
+}

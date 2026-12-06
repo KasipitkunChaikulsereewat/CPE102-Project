@@ -1,0 +1,7 @@
+{
+	"OutputFiles": [
+		"Module.NISBlueprint.cpp.obj",
+		"NISLibrary.cpp.obj"
+	],
+	"ToolChainVersion": "14.44.35219"
+}
