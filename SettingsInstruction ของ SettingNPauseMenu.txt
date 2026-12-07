@@ -1,0 +1,3 @@
+- test บน map ที่ชื่อว่า TestWorld นะ
+- MainMenu คือแมพเอาไว้ test กับ main menu
+- Audio นี้เอาไว้ test เสียง อยู่ใน folder AudioClips
