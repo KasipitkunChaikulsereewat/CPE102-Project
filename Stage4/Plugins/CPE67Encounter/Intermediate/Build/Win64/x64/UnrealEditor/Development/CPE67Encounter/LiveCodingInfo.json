@@ -1,0 +1,11 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.CPE67Encounter.cpp.obj": [
+			"CPE67Encounter.gen.cpp.obj",
+			"CPE67Encounter.init.gen.cpp.obj",
+			"PerModuleInline.gen.cpp.obj",
+			"CPE67Encounter.cpp.obj"
+		]
+	}
+}

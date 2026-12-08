@@ -1,0 +1,6 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "FriendlyName": "CPE67 Encounter",
+  "Modules": [{"Name": "CPE67Encounter", "Type": "Runtime", "LoadingPhase": "Default"}]
+}

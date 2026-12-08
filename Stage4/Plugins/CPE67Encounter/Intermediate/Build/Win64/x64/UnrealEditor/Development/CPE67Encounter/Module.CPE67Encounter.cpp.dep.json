@@ -1,0 +1,19 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\unreal projects\\stage4\\plugins\\cpe67encounter\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\cpe67encounter\\module.cpe67encounter.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\unreal projects\\stage4\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\unreal projects\\stage4\\plugins\\cpe67encounter\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\cpe67encounter\\definitions.cpe67encounter.h",
+            "d:\\unreal projects\\stage4\\plugins\\cpe67encounter\\intermediate\\build\\win64\\unrealeditor\\inc\\cpe67encounter\\uht\\cpe67encounter.gen.cpp",
+            "d:\\unreal projects\\stage4\\plugins\\cpe67encounter\\source\\cpe67encounter\\cpe67encounter.h",
+            "d:\\unreal projects\\stage4\\plugins\\cpe67encounter\\intermediate\\build\\win64\\unrealeditor\\inc\\cpe67encounter\\uht\\cpe67encounter.generated.h",
+            "d:\\unreal projects\\stage4\\plugins\\cpe67encounter\\intermediate\\build\\win64\\unrealeditor\\inc\\cpe67encounter\\uht\\cpe67encounter.init.gen.cpp",
+            "d:\\unreal projects\\stage4\\plugins\\cpe67encounter\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\cpe67encounter\\permoduleinline.gen.cpp",
+            "d:\\ue_5.8\\engine\\source\\runtime\\core\\public\\hal\\permoduleinline.inl"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
